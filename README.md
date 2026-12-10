@@ -68,7 +68,7 @@
 
 jService is an open source Ruby on Rails trivia API that serves approximately 200,000 Jeopardy! questions, answers, and categories scraped from the J! Archive fan site. The original public deployment at jservice.io is no longer operational, but the project (sottenad/jService, MIT licensed) remains available for self-hosting against PostgreSQL. The API exposes random clues, final Jeopardy clues, filtered clue queries, category listings, single-category lookup, and invalid-clue reporting under /api/*.
 
-**Areas:** Trivia · Jeopardy · Open Source · Ruby · Rails · Public APIs
+**Areas:** Trivia · Jeopardy · Open Source · Ruby · Ruby on Rails · Public APIs
 
 ## jService on APIs.io (historical record)
 
@@ -88,7 +88,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Jservice Agentic Access](https://apis.io/agentic-access/jservice/jservice-agentic-access/)
+- [jService Agentic Access](https://apis.io/agentic-access/jservice/jservice-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -101,8 +101,8 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Jservice Category Structure](https://apis.io/json-structure/jservice/jservice-category-structure/)
-- [Jservice Clue Structure](https://apis.io/json-structure/jservice/jservice-clue-structure/)
+- [jService Category Structure](https://apis.io/json-structure/jservice/jservice-category-structure/)
+- [jService Clue Structure](https://apis.io/json-structure/jservice/jservice-clue-structure/)
 
 #### JSON-LD (1)
 
@@ -120,12 +120,12 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Jservice Categories Example](https://apis.io/examples/jservice/jservice-categories-example/)
-- [Jservice Category Example](https://apis.io/examples/jservice/jservice-category-example/)
-- [Jservice Clues Example](https://apis.io/examples/jservice/jservice-clues-example/)
-- [Jservice Final Example](https://apis.io/examples/jservice/jservice-final-example/)
-- [Jservice Invalid Example](https://apis.io/examples/jservice/jservice-invalid-example/)
-- [Jservice Random Example](https://apis.io/examples/jservice/jservice-random-example/)
+- [jService Categories Example](https://apis.io/examples/jservice/jservice-categories-example/)
+- [jService Category Example](https://apis.io/examples/jservice/jservice-category-example/)
+- [jService Clues Example](https://apis.io/examples/jservice/jservice-clues-example/)
+- [jService Final Example](https://apis.io/examples/jservice/jservice-final-example/)
+- [jService Invalid Example](https://apis.io/examples/jservice/jservice-invalid-example/)
+- [jService Random Example](https://apis.io/examples/jservice/jservice-random-example/)
 
 #### Collections (4)
 
@@ -147,7 +147,7 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Jservice Domain Security](https://apis.io/security/jservice/jservice-domain-security/)
+- [jService Domain Security](https://apis.io/security/jservice/jservice-domain-security/)
 
 ## Where to find this API
 
